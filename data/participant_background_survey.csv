@@ -1,0 +1,41 @@
+timestamp,user_id,forensics_exp,media_formats,gen_ai_frequency,ai_image_count,faithful
+2024-11-19 17:04:58.020992,4e1e4bfddd8c9864159386c98340eaaa,----Please select one----,,----Please select one----,----Please select one----,1
+2024-11-19 17:45:16.431626,9609eef0dff695194eb6d70ec81a1c6a,None,NA,Rarely (used 10 or fewer times),0,1
+2024-11-19 17:55:44.863638,b607dda1a0def07e1877b6ed31541d78,More than 1 year,"Text,Audio,Images,Video,Other",Often (typically use at least once a week),11-100,1
+2024-11-19 17:55:52.813606,614bce94324d34e6c74088cbfbb3e863,None,,"Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",11-100,1
+2024-11-19 17:57:19.499708,74c8c12bf85c2bfc8d07a850dcfd8adc,None,,Often (typically use at least once a week),11-100,1
+2024-11-19 17:57:26.524587,7fdb226de0628f80de19efeca7b86191,None,,Daily (typically use at least once a day),11-100,1
+2024-11-19 17:57:41.710534,a2072e52f2bbd36d2128189b807940ba,None,NA,I have never used a generative AI tool,0,1
+2024-11-19 17:57:47.646911,c8c205d723f8049576099c61fffd1d67,Less than 1 year,"Images,Video",Often (typically use at least once a week),100+,1
+2024-11-19 17:59:55.016349,c0eec62e06f5958fd176fc016797834c,Less than 1 year,"Text,Images,Other","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",0,1
+2024-11-19 18:04:03.436552,db41179636c2ace6fbbfb5d17a9a792e,Less than 1 year,"Text,Images,Video","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",2-10,1
+2024-11-19 18:05:25.821727,5ad62073a37821b475b16520ca72a0a2,More than 1 year,"Audio,Images,Video",Often (typically use at least once a week),----Please select one----,1
+2024-11-19 18:05:31.930694,b8d392077cb5712067c072a420f5ad12,Less than 1 year,"Images,Video","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",2-10,1
+2024-11-19 18:05:59.660187,51756b2743354bf4f801da76f04f2915,Less than 1 year,"Images,Video",Rarely (used 10 or fewer times),2-10,1
+2024-11-19 18:05:59.932572,9f71c23b5c0a294ce0cc5f445637fe54,More than 1 year,"Text,Audio,Images,Video,Other",Rarely (used 10 or fewer times),0,1
+2024-11-19 18:06:26.112615,aae71db110347b6d017c3c0b7a1cfb4d,More than 1 year,"Images,Video","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",11-100,1
+2024-11-19 18:07:00.455113,fbb4b8501b14933d2f5c3ef1221e7444,Less than 1 year,Images,Rarely (used 10 or fewer times),2-10,1
+2024-11-19 18:07:23.327681,5ad62073a37821b475b16520ca72a0a2,More than 1 year,"Audio,Images,Video",Often (typically use at least once a week),11-100,1
+2024-11-19 18:07:45.274803,aced8cfd9a072880c18705d7fd1ae26e,None,NA,I have never used a generative AI tool,0,1
+2024-11-19 18:08:01.078533,7c74900cc8cfd1f701e805f98264065f,Less than 1 year,Video,Rarely (used 10 or fewer times),0,1
+2024-11-19 18:08:34.961902,e4c738c381454eededd55b8ceda46a88,More than 1 year,"Audio,Images,Video",Rarely (used 10 or fewer times),2-10,1
+2024-11-19 18:09:37.253114,220ca34eb952863d039fd85f169be55f,More than 1 year,Text,Rarely (used 10 or fewer times),0,1
+2024-11-19 18:09:51.574058,20fe14d81e9c81bd83715d8bbe57001a,None,"Images,Video","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",2-10,1
+2024-11-19 18:10:27.401356,eebf096eb38946cb193a5647a5abf970,More than 1 year,"Text,Audio,Images,Video,Other","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",11-100,1
+2024-11-19 18:10:44.411069,b5cfe2292d90d7d2b6a576bc94c277d2,Less than 1 year,"Text,Audio,Images,Video",Rarely (used 10 or fewer times),0,1
+2024-11-19 18:10:48.366514,93db819e9eb8a7e1cae8b297b2b7efad,More than 1 year,"Text,Audio,Images,Video",Daily (typically use at least once a day),11-100,1
+2024-11-19 18:11:02.816345,fc083d729ef8a4129a8cdd51ecb6ff81,None,NA,Often (typically use at least once a week),0,1
+2024-11-19 18:11:16.188246,7a57895792e00ff6f822539f312023d0,More than 1 year,"Text,Audio,Images,Video",Rarely (used 10 or fewer times),0,1
+2024-11-19 18:11:19.173927,55b0d57dd3b6a8fdf7ad942139f690fb,Less than 1 year,"Images,Video",Rarely (used 10 or fewer times),2-10,1
+2024-11-19 18:12:28.216698,2287c4cba102b7eeec150ff2e3e5d369,Less than 1 year,"Text,Images",Daily (typically use at least once a day),100+,1
+2024-11-19 18:12:58.244471,4639d6a342ec0f105fd63e38540fbd1e,None,"Audio,Images,Video",Rarely (used 10 or fewer times),0,1
+2024-11-19 18:13:08.036799,d0f4bfb90df53e7ad303fd06c9f367b3,More than 1 year,"Audio,Images,Video","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",11-100,1
+2024-11-19 18:13:11.057983,2e471e87c43a54959f562167b48862b6,Less than 1 year,Audio,"Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",2-10,1
+2024-11-19 18:13:17.561402,f92abbfad5bfbc58e22f1dc3224b8355,None,NA,Often (typically use at least once a week),0,1
+2024-11-19 18:13:21.046886,3917288e92c2b1857353a7b79c719737,None,NA,"Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",11-100,1
+2024-11-19 18:13:26.908331,2ae52fe5a225b3bae323cbfa07c94d7d,More than 1 year,"Images,Video",Daily (typically use at least once a day),100+,1
+2024-11-19 18:14:03.379134,ac1162a363eb31eecfc83ab335ed831a,None,NA,Rarely (used 10 or fewer times),0,1
+2024-11-19 18:14:12.043113,a18448d0ea68d3644ae745105404693f,More than 1 year,"Audio,Images,Video","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",2-10,1
+2024-11-19 18:14:26.949477,10f4db6abd79b6ac1fc7c400cbac96f3,More than 1 year,"Audio,Images,Video",Often (typically use at least once a week),11-100,1
+2024-11-19 18:16:34.593699,87e12ae74dee19cae3a70f58d97b9119,None,NA,Often (typically use at least once a week),2-10,1
+2024-11-19 18:22:47.504288,75204f5bf2a3e789a71bddb8cabea2e1,Less than 1 year,"Text,Images,Other","Occasionally (used more than 10 times, but not on a consistent, ongoing basis)",2-10,1

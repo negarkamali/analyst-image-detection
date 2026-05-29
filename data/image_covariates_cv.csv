@@ -1,0 +1,118 @@
+filename,width_px,height_px,faces_count,has_face,brightness_mean,brightness_std,laplacian_var,noise_sigma,pose_group,model
+mj_fullbody3_018.png,1024,1024,2,True,75.76,44.09,293.86,1.1731,candid,Midjourney
+fullbody3_024.jpeg,1012,1012,3,True,122.69,73.83,117.68,0.3707,candid,Real
+mj_fullbody3_024.png,1024,1024,3,True,115.72,47.02,1430.88,2.1951,candid,Midjourney
+ng1_003.jpeg,1080,1080,4,True,77.38,50.02,13.73,0.4137,candid,Real
+pair_ff_ng3_014.jpeg,612,421,0,False,145.15,67.8,1165.47,0.9266,candid,Real
+mj_fullbody3_025.png,1024,1024,0,False,50.07,39.28,375.56,2.2966,candid,Midjourney
+ff_portrait3_008.jpeg,2048,2048,5,True,109.78,60.29,70.78,0.3707,candid,Adobe Firefly
+ff_portrait1_001.jpeg,2048,2048,3,True,121.44,62.32,216.58,0.3955,candid,Adobe Firefly
+pg1_003.jpeg,1080,1080,5,True,89.21,58.54,139.78,0.3028,posed,Real
+mj_pg3_009.png,1024,1024,9,True,84.71,36.46,526.12,1.9938,posed,Midjourney
+ng3_010.jpeg,770,770,1,True,114.59,73.34,153.74,0.4815,candid,Real
+ff_ng3_013.jpeg,2048,2048,2,True,127.92,71.07,282.69,0.3028,candid,Adobe Firefly
+portrait2_005.jpeg,488,488,1,True,99.41,35.61,42.91,0.278,candid,Real
+fullbody3_004.jpeg,1080,1080,2,True,161.57,22.99,9.05,0.1108,candid,Real
+pair_mj_ng3_020.jpeg,1200,800,1,True,107.44,67.35,268.57,0.278,candid,Real
+pair_mj_portrait1_004.jpeg,1058,1093,1,True,84.5,64.97,154.8,0.1605,candid,Real
+pg3_010.jpeg,1000,1000,3,True,102.46,75.32,269.8,0.5063,posed,Real
+pair_mj_portrait1_012.jpeg,1600,900,2,True,100.0,72.66,1947.89,0.321,candid,Real
+mj_ng3_023.png,1024,1024,4,True,71.6,72.69,698.51,2.6194,candid,Midjourney
+ff_pg2_004.jpeg,2048,2048,10,True,124.53,67.03,471.39,0.5808,posed,Adobe Firefly
+ff_portrait2_005.jpeg,2048,2048,3,True,138.72,48.95,25.65,0.4203,candid,Adobe Firefly
+ff_pg3_004.jpeg,2048,2048,5,True,106.87,53.84,237.5,0.5245,posed,Adobe Firefly
+pair_mj_fullbody3_021.jpeg,600,400,2,True,110.58,64.74,133.07,0.2532,candid,Real
+mj_fullbody3_022.png,1024,1024,1,True,54.62,39.73,891.66,1.6364,candid,Midjourney
+pg2_007.jpeg,1040,1042,3,True,166.43,82.33,1669.29,1.241,posed,Real
+portrait4_003.jpeg,816,806,1,True,89.05,38.08,483.18,0.6238,candid,Real
+ff_fullbody3_004.jpeg,2048,2048,3,True,134.41,51.75,65.55,0.321,candid,Adobe Firefly
+mj_ng3_022.png,1024,1024,0,False,61.21,50.87,332.91,1.8266,candid,Midjourney
+portrait2_012.jpeg,844,844,1,True,130.67,60.64,146.98,0.513,candid,Real
+mj_ng3_020.png,1024,1024,2,True,75.01,57.31,501.37,0.9018,candid,Midjourney
+pg1_002.jpeg,1080,1080,8,True,77.99,58.15,150.93,0.3707,posed,Real
+ff_pg3_008.jpeg,2048,2048,11,True,117.79,57.58,238.45,0.5063,posed,Adobe Firefly
+mj_fullbody3_021.png,1024,1024,2,True,87.41,59.64,549.29,2.1246,candid,Midjourney
+portrait1_001.jpeg,1020,1020,1,True,82.26,59.1,13.46,0.1605,candid,Real
+fullbody3_025.jpeg,872,872,2,True,121.38,39.02,354.47,1.2228,candid,Real
+portrait3_008.jpeg,298,298,1,True,97.99,70.78,1582.16,1.0707,candid,Real
+portrait3_015.jpeg,185,185,0,False,108.66,56.19,5279.36,1.4081,candid,Real
+ff_ng3_003.jpeg,2048,2048,2,True,126.33,64.06,276.18,1.155,candid,Adobe Firefly
+ff_fullbody3_003.jpeg,2048,2048,7,True,127.19,60.16,310.84,0.3707,candid,Adobe Firefly
+fullbody3_022.jpeg,992,992,3,True,121.56,58.38,456.37,1.2046,candid,Real
+mj_portrait4_003.png,1024,1024,2,True,114.58,43.98,721.91,1.926,candid,Midjourney
+ng3_020.jpeg,1174,1174,6,True,137.09,61.67,1028.3,2.0137,candid,Real
+fullbody3_018.jpeg,1015,1016,3,True,151.47,48.05,131.1,0.9018,candid,Real
+pair_ff_ng3_013.jpeg,372,248,1,True,144.46,46.85,693.87,0.5493,candid,Real
+pair_mj_fullbody3_011.jpeg,1841,1536,2,True,116.69,63.56,45.05,0.4567,candid,Real
+fullbody3_015.jpeg,641,640,1,True,89.19,44.9,177.32,0.9399,candid,Real
+pg3_017.jpeg,1024,1024,1,True,151.95,71.55,216.38,0.6238,posed,Real
+fullbody3_003.jpeg,1080,1080,0,False,109.65,50.38,43.23,0.513,candid,Real
+ng2_001.jpeg,1080,1080,6,True,44.17,48.86,63.43,0.3458,candid,Real
+ff_ng3_014.jpeg,2048,2048,2,True,128.1,68.47,108.43,0.278,candid,Adobe Firefly
+ng3_017.jpeg,972,972,4,True,100.3,76.92,4866.49,3.5757,candid,Real
+pg3_014.jpeg,746,746,6,True,108.29,63.07,95.89,0.321,posed,Real
+pair_mj_fullbody3_024.jpeg,408,612,0,False,214.57,29.08,904.63,0.0811,candid,Real
+ff_ng2_001.jpeg,2048,2048,7,True,128.79,57.06,698.41,0.7098,candid,Adobe Firefly
+mj_portrait1_004.png,1024,1024,0,False,78.09,40.86,239.59,1.6843,candid,Midjourney
+mj_fullbody1_002.png,1024,1024,2,True,76.7,63.24,223.84,0.599,candid,Midjourney
+ng3_014.jpeg,684,684,2,True,112.25,59.83,264.04,0.4161,candid,Real
+mj_portrait1_012.png,1024,1024,0,False,54.16,55.49,1029.88,1.7424,candid,Midjourney
+ng3_022.jpeg,1030,1030,2,True,68.4,63.76,62.72,0.3458,candid,Real
+portrait1_004.jpeg,320,320,1,True,182.15,60.48,2763.53,0.4137,candid,Real
+portrait1_012.jpeg,478,478,1,True,117.92,74.95,346.18,0.7298,candid,Real
+pair_mj_pg2_007.jpg,1200,675,6,True,139.1,64.53,309.32,0.6735,posed,Real
+fullbody3_021.jpeg,1036,1036,2,True,180.02,77.54,75.56,0.321,candid,Real
+pair_mj_portrait4_003.jpeg,612,408,0,False,170.29,60.1,653.62,0.2532,candid,Real
+ng3_023.jpeg,1012,1012,5,True,115.18,73.11,76.76,0.3888,candid,Real
+ng3_015.jpeg,1020,1020,0,False,159.21,53.82,93.58,0.278,candid,Real
+ng2_003.jpeg,1038,1038,4,True,59.72,46.55,410.81,0.6305,candid,Real
+ng3_003.jpeg,1080,1080,4,True,97.45,57.09,7.75,0.2283,candid,Real
+fullbody3_001.jpeg,1080,1920,6,True,180.91,73.18,2.97,0.1175,candid,Real
+pair_mj_fullbody3_025.jpeg,1280,856,2,True,79.76,50.51,36.19,0.3392,candid,Real
+pair_mj_pg3_009.jpeg,943,530,5,True,113.04,65.27,524.21,0.7595,posed,Real
+pg3_015.jpeg,1022,1022,2,True,97.83,78.33,303.02,0.4137,posed,Real
+mj_ng3_010.png,608,608,0,False,93.91,46.38,44.13,0.1605,candid,Midjourney
+mj_pg3_015.png,1024,1024,5,True,86.53,63.06,608.07,1.2476,posed,Midjourney
+pair_mj_portrait3_015.jpeg,612,408,1,True,82.44,75.31,6048.12,1.8386,candid,Real
+mj_portrait2_012.png,1024,1024,1,True,93.83,51.29,524.29,1.4015,candid,Midjourney
+pg3_008.jpeg,1010,1010,5,True,123.43,62.96,372.16,0.5875,posed,Real
+ff_pg1_002.jpeg,2048,2048,4,True,109.42,69.73,478.22,1.5504,posed,Adobe Firefly
+mj_fullbody3_011.png,1024,1024,4,True,119.93,63.22,487.48,1.0871,candid,Midjourney
+mj_pg3_014.png,1024,1024,3,True,91.56,72.38,845.66,1.3899,posed,Midjourney
+mj_ng3_005.png,1024,1024,2,True,72.93,50.76,345.09,0.9878,candid,Midjourney
+mj_pg2_007.png,1024,1024,11,True,125.35,67.74,820.97,2.0137,posed,Midjourney
+fullbody3_010.jpeg,754,754,5,True,74.57,46.2,282.82,0.8836,candid,Real
+pg3_012.jpeg,1032,1032,2,True,108.34,83.61,553.86,0.6668,posed,Real
+ff_portrait3_006.jpeg,2048,2048,2,True,134.33,64.05,340.73,0.5063,candid,Adobe Firefly
+pair_mj_fullbody3_022.jpeg,612,408,1,True,134.1,66.26,290.13,0.4385,candid,Real
+ff_portrait2_006.jpeg,2048,2048,1,True,132.62,48.12,215.58,0.5311,candid,Adobe Firefly
+pg3_004.jpeg,1080,1080,5,True,128.04,56.55,360.41,0.8521,posed,Real
+pg2_004.jpeg,1080,1080,8,True,130.88,68.12,316.18,0.92,posed,Real
+mj_portrait3_015.png,1024,1024,4,True,73.87,74.33,542.22,1.9459,candid,Midjourney
+ff_portrait4_001.jpeg,2048,2048,4,True,131.34,69.16,154.34,0.5063,candid,Adobe Firefly
+mj_pg3_017.png,1024,1024,2,True,105.72,80.5,194.89,1.3137,posed,Midjourney
+pair_mj_fullbody3_018.jpeg,5760,3840,4,True,117.27,66.98,18.64,0.2283,candid,Real
+mj_ng2_003.png,1024,1024,2,True,77.72,69.71,1453.33,2.0816,candid,Midjourney
+ng3_013.jpeg,1020,1020,3,True,103.33,56.66,224.09,0.6172,candid,Real
+ff_fullbody3_010.jpeg,2048,2048,1,True,123.04,39.21,209.04,0.3888,candid,Adobe Firefly
+portrait3_010.jpeg,734,734,2,True,54.38,44.21,1274.99,2.6788,candid,Real
+portrait2_006.jpeg,1080,1080,2,True,154.27,47.11,27.34,0.1175,candid,Real
+portrait3_006.jpeg,800,800,1,True,108.4,49.45,646.31,0.3707,candid,Real
+ng3_005.jpeg,1080,1080,2,True,88.26,48.19,33.28,0.3822,candid,Real
+mj_portrait3_010.png,1024,1024,1,True,104.64,62.0,408.92,3.3589,candid,Midjourney
+portrait4_001.jpeg,1543,1543,4,True,110.08,75.6,218.59,0.2598,candid,Real
+pg3_005.jpeg,1080,1080,2,True,108.4,81.88,323.97,0.5311,posed,Real
+mj_pg3_012.png,1024,1024,10,True,98.9,64.27,762.87,1.9211,posed,Midjourney
+mj_ng3_017.png,1024,1024,3,True,54.37,47.43,696.58,2.0337,candid,Midjourney
+fullbody3_011.jpeg,1022,1022,2,True,70.74,57.64,140.94,0.7843,candid,Real
+pair_mj_ng3_015.jpeg,201,251,0,False,161.35,64.14,6435.14,2.9998,candid,Real
+mj_ng3_015.png,1024,1024,3,True,93.68,67.94,481.32,1.5141,candid,Midjourney
+mj_pg3_010.png,1024,1024,3,True,109.17,63.69,399.01,1.855,posed,Midjourney
+ff_ng1_003.jpeg,2048,2048,2,True,121.58,62.89,215.49,0.6553,candid,Adobe Firefly
+fullbody1_002.jpeg,400,400,2,True,80.79,57.59,800.23,1.0375,candid,Real
+ff_pg1_003.jpeg,2048,2048,4,True,132.89,56.1,341.1,1.0672,posed,Adobe Firefly
+mj_fullbody3_001.png,1080,1920,1,True,119.95,49.64,16.32,0.1853,candid,Midjourney
+mj_fullbody3_015.png,1024,1024,0,False,175.51,54.02,204.6,1.605,candid,Midjourney
+pg3_009.jpeg,676,676,4,True,123.35,46.14,424.02,1.0392,posed,Real
+mj_pg3_005.png,1024,1024,3,True,95.6,90.72,643.74,1.4511,posed,Midjourney
+pair_mj_pg3_015.jpeg,408,612,2,True,161.93,66.91,538.04,0.321,posed,Real
