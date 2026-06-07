@@ -6,6 +6,7 @@ This repository contains the replication materials for the paper. It includes th
 
 - The 50 AI-generated stimuli are in `data/images_ai_generated/`.
 - The 47 real-photograph stimuli are in `data/images_real_photos/`.
+- The 30-minute training slide deck used in the experiment is `training_slide_deck.pdf`.
 - Open and run the Jupyter notebook `Analyst_Image_Detection.ipynb`.
 
 ## Data Files
