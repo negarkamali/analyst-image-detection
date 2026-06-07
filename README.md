@@ -4,8 +4,8 @@ This repository contains the replication materials for the paper. It includes th
 
 ## Data and Stimuli
 
-- The 50 AI-generated images used as stimuli are included in `data/images_ai_generated/`.
-- The 47 real-photograph stimuli are not redistributed here for copyright reasons. Their filenames are listed in `data/image_metadata.csv` (rows with `fake == 0`).
+- The 50 AI-generated stimuli are in `data/images_ai_generated/`.
+- The 47 real-photograph stimuli are in `data/images_real_photos/`.
 - Open and run the Jupyter notebook `Analyst_Image_Detection.ipynb`.
 
 ## Data Files
